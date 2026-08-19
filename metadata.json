@@ -1,0 +1,6 @@
+{
+  "name": "Lume",
+  "description": "Lume is an AI-powered vector design studio that turns plain-language prompts into complete, fully-built app layouts on an infinite canvas. Pick a design system, refine colors and typography, then export production-ready React + Tailwind or HTML/CSS code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

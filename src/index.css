@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-slate-50: var(--color-zinc-50);
+  --color-slate-100: var(--color-zinc-100);
+  --color-slate-200: var(--color-zinc-200);
+  --color-slate-300: var(--color-zinc-300);
+  --color-slate-400: var(--color-zinc-400);
+  --color-slate-500: var(--color-zinc-500);
+  --color-slate-600: var(--color-zinc-600);
+  --color-slate-700: var(--color-zinc-700);
+  --color-slate-800: var(--color-zinc-800);
+  --color-slate-900: var(--color-zinc-900);
+  --color-slate-950: var(--color-zinc-950);
+}
+
+/* Premium modern thin scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.15); /* slate-400 with opacity */
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.3); /* slightly brighter slate on hover */
+}
+
+/* Custom interactive tree guides for hierarchical layers */
+.tree-guide-line {
+  position: relative;
+}
+
+.tree-guide-line::before {
+  content: '';
+  position: absolute;
+  left: -12px;
+  top: -4px;
+  bottom: 8px;
+  width: 1.5px;
+  background: linear-gradient(to bottom, rgba(51, 65, 85, 0.4) 70%, transparent);
+  transition: all 0.2s ease;
+}
+
+.group:hover .tree-guide-line::before {
+  background: linear-gradient(to bottom, var(--color-zinc-600) 70%, transparent);
+}
+
+/* Custom focus ring reset to neutral zinc instead of browser default blue */
+*:focus-visible {
+  outline: 2px solid var(--color-zinc-700);
+  outline-offset: 1px;
+}
+
+.no-focus-outline,
+.no-focus-outline:focus,
+.no-focus-outline:focus-visible,
+#ai-agent-input-field:focus,
+#ai-agent-input-field:focus-visible {
+  outline: none !important;
+  outline-style: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* Remove any box/border around the AI prompt bar contentEditable */
+[contenteditable]:focus,
+[contenteditable]:focus-visible,
+[contenteditable]:empty::before {
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
