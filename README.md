@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="public/lume.svg" alt="Lume logo" width="96" height="96" />
   <h1>Lume</h1>
   <p><strong>AI-powered vector UI/UX design studio</strong></p>
   <p>
@@ -6,6 +7,11 @@
     mobile screen layouts on an infinite canvas — ready to refine, remix, and
     export as production-ready React + Tailwind or HTML/CSS code.
   </p>
+
+  [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+  [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+  [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178c6.svg)](#tech-stack)
+  [![React](https://img.shields.io/badge/React-19-61dafb.svg)](#tech-stack)
 </div>
 
 ## Screenshots
@@ -66,3 +72,24 @@
 ## About
 
 Lume is an AI-powered vector UI/UX design and prototyping platform inspired by Figma, with real-time canvas generation, smart copywriting, and seamless React + Tailwind code export. Use it to design the full flows for any product in minutes.
+
+## Contributing
+
+Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+
+Please read our [Contributing Guide](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md) to get started. We also have a [Security Policy](SECURITY.md) and [Changelog](CHANGELOG.md).
+
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a pull request
+
+## License
+
+Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
+
+## Acknowledgements
+
+- Built with [React](https://react.dev), [Vite](https://vite.dev), and [Tailwind CSS](https://tailwindcss.com)
+- Powered by [Google Gemini](https://ai.google.dev) and OpenAI-compatible providers
